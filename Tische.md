@@ -1,9 +1,13 @@
-* [DIY Barbecue Table](https://www.youtube.com/watch?v=dmvLjHAyDPc)
-* [DIY Dining Table](https://www.youtube.com/watch?v=dmvLjHAyDPc)
 
 # Stahlunterbau
 ## Inspiration
+### Beispielprojekte
+* [DIY Barbecue Table](https://www.youtube.com/watch?v=dmvLjHAyDPc)
+* [DIY Dining Table](https://www.youtube.com/watch?v=dmvLjHAyDPc)
+
+### Beispiele kommerzieller Hersteller
 * Super viele Beispiele auf [tischfabrik24.de](http://www.tischfabrik24.de/index.php?list=EDELSTAHL_TISCHBEINE)
+
 ## Bauteile
 ### Lamellenstopfen
 * Plastikendrohre, damit der Boden nicht zerkratzt
